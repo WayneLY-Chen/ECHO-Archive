@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Outfit:wght@300;400;500&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root {
+  --bg-color: #ffffff;
+  --faint-gray: #f9f9f9;
+  --glass-bg: rgba(255, 255, 255, 0.7);
+  --glass-border: rgba(0, 0, 0, 0.05);
+  --gold-accent: #c5a059;
+  --text-main: #000000;
+  --text-muted: #777777;
+  
+  --font-ui: 'Inter', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: var(--font-ui);
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+.sanctuary-root {
+  min-height: 100vh;
+  position: relative;
+  background: radial-gradient(circle at 50% 20%, #ffffff 0%, #f0f0f0 100%);
+}
+
+.entry-curtain {
+  position: fixed;
+  inset: 0;
+  background: #ffffff;
+  z-index: 5000;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  pointer-events: auto;
+}
+
+.btn-enter {
+  background: transparent;
+  border: 1px solid #000;
+  padding: 1rem 3rem;
+  font-family: var(--font-ui);
+  letter-spacing: 0.4em;
+  text-transform: uppercase;
+  font-size: 0.7rem;
+  cursor: pointer;
+  transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.btn-enter:hover {
+  background: #000;
+  color: #fff;
+  letter-spacing: 0.6em;
+}
+
+.timeline-bar {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 1.5rem;
+  padding: 1rem 2.5rem;
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--glass-border);
+  border-radius: 100px;
+  z-index: 200;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.05);
+  pointer-events: auto;
+}
+
+.lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(40px);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: auto;
+}
+
+.lightbox-content {
+  width: 95vw;
+  max-width: 1300px;
+  height: 85vh;
+  background: #fff;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  box-shadow: 0 60px 120px rgba(0,0,0,0.08);
+  border: 1px solid rgba(0,0,0,0.03);
+  overflow: hidden;
+}
+
+.narrative-side {
+  padding: 5rem 4rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2.5rem;
+  background: linear-gradient(to right, #ffffff, #fafafa);
+}
+
+.narrative-title {
+  font-family: var(--font-serif);
+  font-size: 4rem;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height:1.1;
+}
+
+.narrative-text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.15rem;
+  line-height: 2;
+  color: #444;
+  max-width: 90%;
+}
